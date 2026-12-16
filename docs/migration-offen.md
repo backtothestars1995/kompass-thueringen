@@ -1,6 +1,6 @@
 # Migration – offene Punkte
 
-Übernommen am 26.10.2026 von www.kompass-thueringen.de (11 Projekte, Texte und Bilder); am 12.11.2026 zwei neu veröffentlichte Projekte ergänzt (Zeulenroda-Triebes, Neudietendorf).
+Übernommen am 26.10.2026 von www.kompass-thueringen.de (11 Projekte, Texte und Bilder); am 12.11.2026 zwei neu veröffentlichte Projekte ergänzt (Zeulenroda-Triebes, Neudietendorf), am 16.12.2026 Bad Frankenhausen.
 Fehlende Felder sind in den Projektdateien leer gelassen. Hier steht, was die Redaktion noch ergänzen oder prüfen sollte.
 
 ## Gilt für alle Projekte
@@ -88,6 +88,12 @@ Datei: `src/content/projekte/cafe-12-neudietendorf.md` · Quelle: https://www.ko
 
 - Zeitraum auf der Live-Seite: „2019-2023“ – übernommen als 2019–2023
 - Adresse aus der Projektbeschreibung bzw. den Kontaktangaben übernommen (Zinzendorfstraße 12)
+
+### Bad Frankenhausen – Umnutzung „Altes Gymnasium Haus II“ zu einem Mehrgenerationen-Wohnhaus
+Datei: `src/content/projekte/altes-gymnasium-bad-frankenhausen.md` · Quelle: https://www.kompass-thueringen.de/project/umnutzung-altes-gymnasium-haus-ii-zu-einem-mehrgenerationen-wohnhaus/
+
+- Adresse aus der Projektbeschreibung übernommen (Kantor-Bischoff-Platz, ohne Hausnummer)
+- Alternativtexte und Bildunterschriften aus den Bildtiteln der Live-Seite; Hauptbild aus dem Dateinamen abgeleitet
 
 ## Weitere Inhalte der Redaktion
 
